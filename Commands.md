@@ -12,6 +12,8 @@
 `!random` - Returns a random number.
 
 
+`!flip` - Flips a coin.
+
 
 ***
 
@@ -31,6 +33,10 @@
 
 `!np` - Returns current playing song
 
+
+***
+
+### Moderation
 
 
 
