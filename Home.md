@@ -7,6 +7,8 @@
 This bot was made by Samstep for [Honeydew's](https://www.youtube.com/channel/UCHB3bOLETacc5F_KJxzEjHg) Discord Server.
 
 You can see the discord bot's official Trello [here](https://trello.com/b/xeMK8kKX/honeydew-discord-bot).
+
+
 <https://trello.com/b/xeMK8kKX/honeydew-discord-bot>
 
 My social links: [YouTube](http://www.bit.ly/subtosamstep) **|** [Twitch](http://www.twitch.tv/saamstep) **|** [Twitter](http://www.twitter.com/saamstep)
