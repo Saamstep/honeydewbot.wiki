@@ -39,5 +39,14 @@
 ### Moderation
 
 
+`!cya` - Kicks a user
+
+
+`!getout` - Bans a user
+
+
+`!warn` - Warns a user
+
+
 
 
