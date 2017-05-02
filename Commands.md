@@ -21,10 +21,13 @@
 `!submit` - Returns requirements/how to submit a clip for a Honeydew montage.
 
 
+`!@rules` - Returns the rules.
+
+
 
 ***
 
-### Music
+### Music ** *Coming Soon* **
 `!play` - Play a song from YouTube
 
 
@@ -37,15 +40,13 @@
 ***
 
 ### Moderation
+`!@cya` - Kicks a user
 
 
-`!cya` - Kicks a user
+`!@getout` - Bans a user
 
 
-`!getout` - Bans a user
-
-
-`!warn` - Warns a user
+`!@warn` - Warns a user ** *COMING SOON* **
 
 
 
