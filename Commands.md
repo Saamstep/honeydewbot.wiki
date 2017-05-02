@@ -24,6 +24,9 @@
 `!@rules` - Returns the rules.
 
 
+`!@help` - Sends a direct message of these commands.
+
+
 
 ***
 
