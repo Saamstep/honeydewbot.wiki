@@ -27,7 +27,7 @@
 
 ***
 
-### Music ** *Coming Soon* **
+### Music (*Coming Soon*)
 `!play` - Play a song from YouTube
 
 
@@ -46,7 +46,7 @@
 `!@getout` - Bans a user
 
 
-`!@warn` - Warns a user ** *COMING SOON* **
+`!@warn` - Warns a user (*COMING SOON*)
 
 
 
