@@ -46,14 +46,13 @@
 ***
 
 ### Moderation
-`!@cya` - Kicks a user
+`!@kick` - Kicks a user
 
 
-`!@getout` - Bans a user
+`!@ban` - Bans a user
 
 
 `!@warn` - Warns a user *(COMING SOON)*
-
 
 
 [Go Back⬅](https://github.com/Saamstep/honeydewbot/wiki/Home)
