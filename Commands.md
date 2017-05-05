@@ -46,11 +46,16 @@
 ***
 
 ### Moderation
-`!@kick` - Kicks a user
+_All `<user>` fields are mentionable. (Ex: `!@kick @stan`)_
 
 
-`!@ban` - Bans a user
+`!@kick <user>` - Kicks a user
 
+
+`!@ban <user>` - Bans a user
+
+
+`!@softban <user>` - Bans user and deletes all of <user> messages within 24 hours.
 
 `!@warn` - Warns a user *(COMING SOON)*
 
