@@ -9,11 +9,13 @@
 `!roll` - Roll a dice.
 
 
-`!random` - Returns a random number.
+`!random` - Returns a random number (within 1-100).
 
 
 `!flip` - Flips a coin.
 
+
+`!choose <option1> <option2>` - Chooses between 2 options
 
 ***
 
