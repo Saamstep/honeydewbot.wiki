@@ -24,6 +24,6 @@ Thank you to the Official Discord.JS discord for some help when I was stuck. And
  
 _You can find **Bot Commands** on the Next Page._
 
-[Next Page➞](https://github.com/Saamstep/honeydewbot/wiki/Commands)
+[Next Page⇨](https://github.com/Saamstep/honeydewbot/wiki/Commands)
 
 
