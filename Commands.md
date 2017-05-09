@@ -15,7 +15,14 @@
 `!flip` - Flips a coin.
 
 
-`!choose <option1> <option2>` - Chooses between 2 options
+`!choose <option1> <option2>` - Chooses between 2 options.
+
+
+`!owmeme` - Sends a random Overwatch meme in the chat.
+
+
+`!amazing` - You'll figure this out eventually :)
+
 
 ***
 
