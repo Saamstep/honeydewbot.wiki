@@ -1,6 +1,6 @@
 ### Links
 ***
-[Click to view code](https://github.com/Saamstep/honeydewbot)
+[View Code](https://github.com/Saamstep/honeydewbot)
 
 
 [Report Bug](https://github.com/Saamstep/honeydewbot/issues)
@@ -11,7 +11,7 @@
 
 ### Wiki
 ***
-[Introduction](https://github.com/Saamstep/honeydewbot/wiki)
+[1. Introduction](https://github.com/Saamstep/honeydewbot/wiki)
 
 
-[Commands](https://github.com/Saamstep/honeydewbot/wiki/Commands)
+[2. Commands](https://github.com/Saamstep/honeydewbot/wiki/Commands)
