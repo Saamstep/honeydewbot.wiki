@@ -66,7 +66,17 @@ _All `<user>` fields are mentionable. (Ex: `!@kick @stan`)_
 
 `!@softban <user>` - Bans user and deletes all of <user> messages within 24 hours.
 
-`!@warn` - Warns a user *(COMING SOON)*
+
+`!@warn <user> <reason>` - Warns a user *(COMING SOON)*
+
+
+`!@mute <user>` - Mutes a user
+
+
+`!@unmute` - Unmutes a user
+
+
+`!@purge <# of messages>` - Removes {# of messages}.
 
 
 [Go Back⇦](https://github.com/Saamstep/honeydewbot/wiki/Home)
