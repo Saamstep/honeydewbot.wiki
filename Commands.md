@@ -40,16 +40,16 @@
 ***
 
 ### Music 
-*(Coming Soon)*
+*(Currently Broken)*
 
 
-`!play` - Play a song from YouTube
+`!+play` - Play a song from YouTube
 
 
-`!stop` - Stops playing current song
+`!+madamada` - :D 
 
 
-`!np` - Returns current playing song
+`!+airhorn` - This is pretty self explanatory 
 
 
 ***
