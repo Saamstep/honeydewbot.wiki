@@ -1,4 +1,4 @@
-# Commands
+# Honeydewbot Commands
 
 ***
 
@@ -58,6 +58,12 @@
 _All `<user>` fields are mentionable. (Ex: `!@kick @Samstep#0000`)_
 
 
+`!report types` - Shows all the report categories
+
+
+`!report <user> <type#>` - Reports a user for `<type#>`. The `<type#>` can be found with the command `!report types`.
+
+
 `!@warn <user> <reason>` - Warns a user *(COMING SOON)*
 
 
@@ -70,5 +76,5 @@ _All `<user>` fields are mentionable. (Ex: `!@kick @Samstep#0000`)_
 `!@purge <# of messages>` - Removes {# of messages}.
 
 
-[Go Back⇦](#Home)
+[Go Back⇦](https://github.com/Saamstep/honeydewbot/wiki/Home)
 
