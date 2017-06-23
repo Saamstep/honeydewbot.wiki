@@ -55,16 +55,7 @@
 ***
 
 ### Moderation
-_All `<user>` fields are mentionable. (Ex: `!@kick @stan`)_
-
-
-`!@kick <user>` - Kicks a user
-
-
-`!@ban <user>` - Bans a user
-
-
-`!@softban <user>` - Bans user and deletes all of <user> messages within 24 hours.
+_All `<user>` fields are mentionable. (Ex: `!@kick @Samstep#0000`)_
 
 
 `!@warn <user> <reason>` - Warns a user *(COMING SOON)*
@@ -79,5 +70,5 @@ _All `<user>` fields are mentionable. (Ex: `!@kick @stan`)_
 `!@purge <# of messages>` - Removes {# of messages}.
 
 
-[Go Back⇦](https://github.com/Saamstep/honeydewbot/wiki/Home)
+[Go Back⇦](#Home)
 
